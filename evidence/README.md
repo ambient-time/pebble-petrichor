@@ -27,7 +27,9 @@ life, daylight readability, and wrist-tap sensitivity remain untested.
 The one-second default samples a repeating second-wave pattern; brief tap
 animation shows the intermediate spreading motion.
 
-`independent-build.json` records a clean rebuild from the released source ZIP.
+`independent-build.json` records a clean rebuild from the generated source ZIP.
 It compares every application byte apart from the SDK header CRC, resource
 timestamp, and validated GNU build ID, and checks resource packs for exact
-agreement. This proof stays outside the ZIP whose hash it records.
+agreement. This proof stays outside the ZIP whose hash it records. The PBW and
+ZIP are generated release artifacts, excluded from Git; `release/SHA256SUMS`
+records their hashes.
